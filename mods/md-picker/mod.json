@@ -1,0 +1,1 @@
+{ "place": "none", "title": "Picker", "overlay": { "kind": "window", "width": 640 }, "palette": [{ "title": "Search the vault", "command": "mod.open", "args": { "name": "md-picker" }, "words": "picker goto notes markdown vault" }] }
